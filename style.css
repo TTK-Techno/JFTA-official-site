@@ -601,3 +601,79 @@ body {
   margin-top: 12px;
   color: #666;
 }
+
+
+/* =========================
+   会員規約ページ
+========================= */
+
+.rules-section {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.rules-intro {
+  color: #555;
+  line-height: 2;
+  margin-bottom: 45px;
+}
+
+.rules-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.rules-content h2 {
+  font-size: 19px;
+  border-left: 5px solid #f5c400;
+  padding: 8px 15px;
+  margin-top: 45px;
+  margin-bottom: 18px;
+}
+
+.rules-content p,
+.rules-content li {
+  font-size: 15px;
+  line-height: 2;
+  color: #444;
+}
+
+.rules-content ol {
+  padding-left: 25px;
+}
+
+.rules-content li {
+  padding-left: 5px;
+  margin-bottom: 8px;
+}
+
+.rules-enactment {
+  margin-top: 60px;
+  padding: 25px;
+  background: #f7f7f7;
+  border-top: 3px solid #f5c400;
+}
+
+.rules-enactment h2 {
+  margin-top: 0;
+}
+
+.rules-back {
+  text-align: center;
+  margin-top: 60px;
+}
+
+@media screen and (max-width: 768px) {
+  .rules-content h2 {
+    font-size: 17px;
+  }
+
+  .rules-content p,
+  .rules-content li {
+    font-size: 14px;
+  }
+
+  .rules-intro {
+    font-size: 14px;
+  }
+}
