@@ -673,6 +673,18 @@ body {
     font-size: 14px;
   }
 
+   /* 会員規約ページ タイトル */
+.rules-hero {
+  text-align: center;
+}
+
+.rules-hero p,
+.rules-hero h1,
+.rules-hero span {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
   .rules-intro {
     font-size: 14px;
   }
