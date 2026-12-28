@@ -581,14 +581,6 @@ body {
   color: #fff;
 }
 
-/* 加盟申請セクション */
-.application-section {
-  max-width: 620px;
-  margin: 80px auto;
-  padding: 0 24px;
-  box-sizing: border-box;
-}
-
 .application-section > p:first-child {
   color: #b99a00;
   font-size: 12px;
