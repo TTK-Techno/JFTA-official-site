@@ -562,3 +562,21 @@ body {
     text-align: center;
   }
 }
+
+/* 加盟申請ボタン */
+.application-section .button {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 14px 36px;
+  background-color: #f5c400;
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.application-section .button:hover {
+  background-color: #111;
+  color: #fff;
+}
