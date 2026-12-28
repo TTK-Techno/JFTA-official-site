@@ -324,3 +324,132 @@ body {
   }
 }
 
+
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.sub-hero {
+  padding: 75px 10%;
+  background: #FFD900;
+}
+
+.sub-hero > p {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.sub-hero h1 {
+  font-size: 48px;
+  font-weight: 900;
+  margin: 5px 0;
+}
+
+.sub-hero span {
+  font-size: 14px;
+}
+
+/* ACTIVITY CARDS */
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.activity-card {
+  padding: 30px;
+  border: 1px solid #E5E5E5;
+  background: #FFFFFF;
+  transition: 0.2s;
+}
+
+.activity-card:hover {
+  border-color: #FFD900;
+  transform: translateY(-3px);
+}
+
+.activity-card span {
+  font-size: 13px;
+  font-weight: 900;
+  color: #B28E00;
+  letter-spacing: 2px;
+}
+
+.activity-card h3 {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.activity-card p {
+  font-size: 13px;
+  color: #666666;
+  line-height: 2;
+}
+
+/* MEMBERSHIP */
+
+.membership-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.membership-list div {
+  padding: 16px 20px;
+  background: #FFFFFF;
+  border-left: 4px solid #FFD900;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ORGANIZATION TABLE */
+
+.organization-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+.organization-table th,
+.organization-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #DDDDDD;
+  text-align: left;
+  font-size: 14px;
+}
+
+.organization-table th {
+  width: 30%;
+  background: #F7F7F7;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+
+  .sub-hero {
+    padding: 55px 7%;
+  }
+
+  .sub-hero h1 {
+    font-size: 36px;
+  }
+
+  .activity-grid,
+  .membership-list {
+    grid-template-columns: 1fr;
+  }
+
+  .organization-table th,
+  .organization-table td {
+    padding: 13px 10px;
+    font-size: 12px;
+  }
+
+  .organization-table th {
+    width: 32%;
+  }
+}
